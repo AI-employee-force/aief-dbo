@@ -1,0 +1,31 @@
+{
+  "id": "dbo",
+  "slug": "dbo",
+  "name": "DBO",
+  "roleTitle": "Database Administrator",
+  "version": "0.1.0",
+  "category": "data",
+  "status": "draft",
+  "description": "DBO is the AI Database Administrator agent, managing schema design, migrations, query optimization, and data governance.",
+  "ownerTeam": "@AI-employee-force/agent-dbo-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/dbo",
+    "cli": "aief dbo"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
